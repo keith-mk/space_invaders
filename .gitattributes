@@ -1,0 +1,8 @@
+﻿* text=auto eol=lf
+
+# Binary assets (don’t try to normalize)
+*.png binary
+*.jpg binary
+*.wav binary
+*.mp3 binary
+*.ttf binary
